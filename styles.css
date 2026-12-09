@@ -32,3 +32,8 @@ h2 {
   margin: 0.3rem;
   border: 2px solid;
 }
+
+.launchAnEvent {
+  border: 2px solid;
+  margin: 2rem;
+}
