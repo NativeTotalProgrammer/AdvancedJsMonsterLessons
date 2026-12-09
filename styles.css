@@ -37,3 +37,9 @@ h2 {
   border: 2px solid;
   margin: 2rem;
 }
+
+.todo-style {
+  border: 2px solid gold;
+  letter-spacing: 0.3rem;
+  margin: 1.5rem;
+}
